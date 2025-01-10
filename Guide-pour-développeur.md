@@ -1,4 +1,3 @@
-# Bienvenu sur le guide développeur !
 
 ## Structure du programme
 L'architecture actuelle du code permet une compréhension rapide en regroupant les fichiers de façon logique (dossier commandes, data, parser...)
