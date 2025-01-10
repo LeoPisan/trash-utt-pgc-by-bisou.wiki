@@ -1,8 +1,13 @@
 
 ## Structure du programme
-L'architecture actuelle du code permet une compréhension rapide en regroupant les fichiers de façon logique (dossier commandes, data, parser...)
+L'architecture actuelle du code permet une compréhension rapide en regroupant les fichiers de façon logique :
 
+* `commands` contient le code des commandes du cli
+* `parsers` contient les éléments nécessaires au parsing dans le logiciel
+* `utils` contient des fonctions utilitaires variées
+* `data` contient les fichiers CRU gérés par le logiciel
 
+En outre le fichier index.js à la racine du projet sert de point d'entrée dans le logiciel.
 
 ## Pistes d'évolution
 Vous pouvez retrouver ci-dessous le rapport de la première phase de test réalisé par notre équipe durant laquelle nous avons pu identifier des axes clés d'amélioration :
@@ -11,5 +16,5 @@ Vous pouvez retrouver ci-dessous le rapport de la première phase de test réali
 
 ### Axes majeurs d'amélioration
 * mise en place d'une base de **test unitaire**, totalement absent du code source pour le moment
-* ajout d'un **système de mémoire** pour permettre à la commande loadcal de remplir la fonction voulu
+* ajout d'un **système de mémoire** pour permettre à la commande loadcal de remplir la fonction voulue et décrite dans le cahier des charges
 * refactoring pour séparer le code en couches afin d'améliorer les tests et permettre l'implémentation de TU 
