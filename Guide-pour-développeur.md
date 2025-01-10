@@ -17,4 +17,4 @@ Vous pouvez retrouver ci-dessous le rapport de la première phase de test réali
 ### Axes majeurs d'amélioration
 * mise en place d'une base de **test unitaire**, totalement absent du code source pour le moment
 * ajout d'un **système de mémoire** pour permettre à la commande loadcal de remplir la fonction voulue et décrite dans le cahier des charges
-* refactoring pour organiser le code via un modèle d'architecture plus standardisé et faciliter ainsi sa compréhension et sa modification. Etant donné son organisation actuelle du DDD pourrait être envisagé comme l'une des options les plus simples, une architecture multi-tiers est également une option raisonnable.
+* refactoring pour organiser le code via un modèle d'architecture plus standardisé et faciliter ainsi sa compréhension et sa modification. Etant donné son organisation actuelle une organisation inspirée du [DDD](https://en.wikipedia.org/wiki/Domain-driven_design) pourrait être envisagé comme l'une des options les plus simples, une architecture multi-tiers est également une option raisonnable.
