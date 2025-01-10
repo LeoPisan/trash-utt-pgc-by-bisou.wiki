@@ -17,7 +17,5 @@ Vous pouvez retrouver ci-dessous le rapport de la première phase de test réali
 ### Axes majeurs d'amélioration
 * Mise en place d'une base de **test unitaire**, totalement absent du code source pour le moment.
 * Ajout d'un **système de mémoire** pour permettre à la commande loadcal de remplir la fonction voulue et décrite dans le cahier des charges.
-* Refactoring pour organiser le code via un modèle d'architecture plus standardisé et faciliter ainsi sa compréhension et sa modification. Etant donné son organisation actuelle une organisation inspirée du [DDD](https://en.wikipedia.org/wiki/Domain-driven_design) pourrait être envisagé comme l'une des options les plus simples, une architecture multi-tiers est également une o
-
-ption raisonnable.
+* Refactoring pour organiser le code via un modèle d'architecture plus standardisé et faciliter ainsi sa compréhension et sa modification. Etant donné son organisation actuelle une organisation inspirée du [DDD](https://en.wikipedia.org/wiki/Domain-driven_design) pourrait être envisagé comme l'une des options les plus simples, une architecture multi-tiers est également une option raisonnable.
 * Complétion des éléments manquants du cahier des charges en s'appuyant sur le [document de référence](https://github.com/user-attachments/files/18379223/Bisou_cc_SujetA.docx.pdf) et sur les issues ouvertes.
