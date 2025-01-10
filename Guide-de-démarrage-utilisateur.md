@@ -1,0 +1,35 @@
+## Introduction
+Ce projet est un utilitaire en ligne de commande (CLI) permettant de gérer les salles, emplois du temps et visualisations de l’Université Centrale de la République de Sealand (SRU). Ce logiciel est réalisé dans le cadre de GL02, à partir du sujet A.
+
+## Installation
+
+- Cloner le dépôt Github :
+```bash
+git clone https://github.com/plassasseigne/trash-utt-pgc/ {PATH}
+```
+
+- Installer les dépendances depuis le répertoire :
+```bash
+npm install
+```
+
+- Exécuter le CLI puis se laisser guider :
+```bash
+node index.js
+```
+
+## Fonctionnalités
+
+1. **Lecture et analyse des emplois du temps :**
+    - Charge et analyse les fichiers `.cru` contenant les emplois du temps.
+2. **Consultation des salles disponibles :**
+    - Affiche les salles disponibles pour une plage horaire donnée ou les salles associées à un cours.
+3. **Génération de fichiers iCalendar :**
+    - Crée des fichiers `.ics` pour intégrer les cours dans un agenda.
+4. **Classement des salles par capacité d’accueil ou par taux d'occupation :**
+    - Génère un fichier `.csv` listant les salles triées par capacité d’accueil décroissante ou par taux d'occupation.
+5. **Vérification des disponibilités d’une salle :**
+    - Possibilité de consulter les créneaux disponibles d’une salle pour organiser des réunions ou travaux de groupe.
+6. **Import de fichiers cru en mémoire :**
+    - Importe un fichier `.cru` valide avec une vérification des horaires.
+    ⚠️ Le logiciel ne garde actuellement pas en mémoire les fichiers `.cru` importés. ⚠️
